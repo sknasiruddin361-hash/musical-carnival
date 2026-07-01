@@ -1,0 +1,6 @@
+{
+  "name": "NR Islamic Shop",
+  "description": "Premium Islamic e-commerce store specializing in clothing, attar, Quran, and lifestyle products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
